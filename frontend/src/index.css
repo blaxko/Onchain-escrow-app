@@ -1,0 +1,35 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  color-scheme: dark;
+}
+
+body {
+  @apply bg-ink text-paper font-body antialiased;
+  background-image: radial-gradient(circle at 1px 1px, rgba(237, 234, 226, 0.035) 1px, transparent 0);
+  background-size: 22px 22px;
+}
+
+::selection {
+  background-color: #c9a46a;
+  color: #0e1512;
+}
+
+/* visible keyboard focus, everywhere */
+:focus-visible {
+  outline: 2px solid #c9a46a;
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+}
